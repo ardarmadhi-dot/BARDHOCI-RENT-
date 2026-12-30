@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BARDHOCI RENT AL | Makina me qera në Durrës</title>
+<meta name="description" content="Makina me qera dhe në shitje në Durrës, me dorëzim në aeroport.">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,75..125,400..900;1,75..125,800&display=swap" rel="stylesheet">
+<style>
+:root{--k:#000;--p:#121214;--o:#d5d8de;--w:#fff;--g:#a9a9b0;--r:#e01b24}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--k);color:var(--w);font:16px/1.6 Saira,system-ui,sans-serif}
+a{color:inherit}img{max-width:100%}
+section,header,footer{max-width:1100px;margin:auto;padding:56px 20px}
+h1{font-size:clamp(2.6rem,8vw,5rem);line-height:.95;font-style:italic;font-weight:850;font-stretch:115%}
+h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:24px;font-style:italic}
+header{min-height:90vh;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:32px}
+header img{width:100%;filter:drop-shadow(0 0 40px #ffffff40)}
+header p{color:var(--g);margin:20px 0;font-size:1.15rem}
+.btn{display:inline-block;background:var(--o);color:#000;border:0;padding:12px 22px;font:700 1rem Saira,sans-serif;text-decoration:none;cursor:pointer;transform:skew(-8deg)}
+.btn.alt{background:transparent;color:var(--w);box-shadow:inset 0 0 0 2px var(--o)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.road{height:6px;background:repeating-linear-gradient(90deg,var(--o) 0 50px,transparent 50px 90px)}
+ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 32px}
+li{border-bottom:1px solid #333;padding:14px 0;font-size:1.15rem}
+.fleet{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.car{background:var(--p);position:relative;border-bottom:4px solid var(--o)}
+.car .ph{aspect-ratio:4/3;background:#1c1c20;overflow:hidden}.car .ph img{width:100%;height:100%;object-fit:cover}
+.car div.t{padding:16px}.price{color:var(--o);font-size:1.5rem;font-weight:800}
+.car.res{border-color:var(--r)}.car.res .ph img{filter:grayscale(1) brightness(.5)}
+.tag{position:absolute;top:26%;left:0;right:0;background:var(--r);text-align:center;font-weight:900;font-size:1.5rem;padding:8px;transform:rotate(-6deg)}
+iframe{width:100%;height:320px;border:0;margin-top:24px}
+footer{text-align:center;color:var(--g)}
+#gear{width:72px;height:72px;background:#000!important;border-radius:50%;border:2px solid var(--o);padding:0;overflow:hidden;cursor:pointer;background:none;margin:16px auto;display:block}
+dialog{background:var(--p);color:var(--w);border:2px solid var(--o);width:min(640px,94vw);padding:20px;max-height:90vh}
+dialog::backdrop{background:#000c}
+input,select{width:100%;background:#000;color:var(--w);border:1px solid #444;padding:10px;font:inherit;margin:4px 0}
+fieldset{border:1px solid #444;padding:12px;margin:12px 0}
+:focus-visible{outline:3px solid var(--w);outline-offset:2px}
+/* hapja: fenerat */
+#intro{position:fixed;inset:0;z-index:9;display:grid;place-items:center;background:#000;overflow:hidden;cursor:pointer;animation:out .7s 2.6s forwards}
+#intro i{position:absolute;top:50%;width:14vw;height:5px;margin-left:-7vw;background:#fff;border-radius:50%;box-shadow:0 0 40px 18px #cfe4ff;animation:flash 1.5s forwards}
+#intro i:first-child{left:30%}#intro i:nth-child(2){left:70%}
+#intro img{width:min(720px,92vw);opacity:0;animation:show 1s 1.3s forwards}
+@keyframes flash{0%,20%,40%{opacity:0}10%,30%,60%,75%{opacity:1}100%{opacity:0;transform:scale(6)}}
+@keyframes show{from{opacity:0;transform:scale(1.25);filter:brightness(3)}to{opacity:1}}
+@keyframes out{to{opacity:0;visibility:hidden}}
+@media(max-width:700px){header{grid-template-columns:1fr}header img{order:-1}}
+@media(prefers-reduced-motion:reduce){#intro{display:none}}
+</style>
+</head>
+<body>
+<div id="intro" onclick="this.remove()"><i></i><i></i><img src="logo.png" alt=""></div>
+<header>
+  <div><h1>BARDHOCI<br>RENT AL</h1>
+    <p>Makina me qera në Durrës. Drive, rent, enjoy.</p>
+    <div class="row"><a class="btn" href="#flota">Shiko flotën</a><a class="btn alt wa">Shkruaj në WhatsApp</a></div></div>
+  <img src="logo.png" alt="Logo Bardhoci Rent AL">
+</header>
+<div class="road"></div>
+<section><h2>Pse të zgjidhni ne</h2>
+  <ul><li>Siguri, cilësi, besueshmëri</li><li>Makina me qera</li><li>Dorëzime në aeroport 🛫</li><li>Na kontaktoni me DM, telefon ose email</li></ul>
+</section>
+<section id="flota"><h2>Flota jonë</h2><div class="fleet" id="fleet"></div></section>
+<section id="shitje"><h2>Makina në shitje</h2><div class="fleet" id="sale"></div></section>
+<div class="road"></div>
+<section id="kontakt"><h2>Kontakt</h2>
+  <p id="info"></p>
+  <div class="row" style="margin-top:16px"><a class="btn wa">WhatsApp</a><a class="btn alt" id="call">Telefono</a><a class="btn alt" id="mail">Email</a><a class="btn alt" id="tt" target="_blank" rel="noopener">TikTok</a></div>
+  <iframe id="map" title="Harta" loading="lazy"></iframe>
+</section>
+<footer><p>© Bardhoci Rent AL</p><button id="gear" aria-label="Hyr si admin"><img src="logo.png" alt=""></button><p>by Amtech.al</p></footer>
+<dialog id="dlg"></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const DEF={phone:"",email:"",tiktok:"reklama_biznesi_albania",address:"Durrës",map:"Durrës"};
+const START=[{img:"/blu.jpg",name:"Ford Focus Blu",engine:"1.6 naftë",price:"",res:false},{img:"/gri.jpg",name:"Ford Focus Gri",engine:"1.6 naftë",price:"",res:false}];
+let data={cars:START,settings:{...DEF}},code="",loaded=false;
+const wa=t=>"https://wa.me/"+data.settings.phone.replace(/\D/g,"")+(t?"?text="+encodeURIComponent(t):"");
+function render(){
+  const s=data.settings;
+  const src=i=>i.startsWith("/")?i:"/api?img="+i;
+  const card=c=>`<article class="car${c.res?" res":""}"><div class="ph">${c.img?`<img src="${esc(src(c.img))}" alt="${esc(c.name)}">`:""}</div>${c.res?'<div class="tag">E REZERVUAR</div>':""}<div class="t"><h3>${esc(c.name)}</h3><p>Motori: ${esc(c.engine)}</p><p class="price">${c.price?esc(c.price)+(c.sale?" €":" € / ditë"):"Çmimi me marrëveshje"}</p>${c.res||!s.phone?"":`<a class="btn" target="_blank" rel="noopener" href="${wa("Përshëndetje, jam i interesuar për: "+c.name)}">${c.sale?"Pyet":"Rezervo"}</a>`}</div></article>`;
+  const list=(sale,t)=>data.cars.filter(c=>!!c.sale===sale).map(card).join("")||`<p>${t}</p>`;
+  $("fleet").innerHTML=list(false,"Makinat shtohen së shpejti.");$("sale").innerHTML=list(true,"Së shpejti.");
+  document.querySelectorAll(".wa").forEach(a=>{a.href=wa();a.target="_blank";a.hidden=!s.phone});
+  $("call").hidden=!s.phone;
+  $("info").textContent=`📍 ${s.address}  ${s.phone?"📱 "+s.phone:""}`;
+  $("call").href="tel:"+s.phone.replace(/\s/g,"");
+  $("mail").href="mailto:"+s.email;$("mail").hidden=!s.email;
+  $("tt").href="https://www.tiktok.com/@"+encodeURIComponent(s.tiktok);
+  const m="https://maps.google.com/maps?output=embed&q="+encodeURIComponent(s.map);
+  if($("map").src!==m)$("map").src=m;
+}
+async function load(){
+  try{const r=await fetch("/api");if(!r.ok)throw 0;const d=await r.json();data={cars:d.settings?d.cars:START,settings:{...DEF,...d.settings}};loaded=true}catch{}
+  render();
+}
+async function api(body){
+  const r=await fetch("/api",{method:"POST",body:JSON.stringify({code,...body})});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(d.error||"Ndodhi një gabim. Provo përsëri.");
+  return d;
+}
+function shrink(file){return new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const k=Math.min(1,1400/i.width),c=document.createElement("canvas");c.width=i.width*k;c.height=i.height*k;c.getContext("2d").drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(i.src);ok(c.toDataURL("image/jpeg",.82).split(",")[1])};i.onerror=()=>no(new Error("Kjo foto nuk hapet. Përdor JPG ose PNG."));i.src=URL.createObjectURL(file)})}
+const dlg=$("dlg");
+const close='<button type="button" class="btn alt" onclick="dlg.close()">Mbyll</button>';
+function login(){
+  dlg.innerHTML=`<form><h3>Hyrja e adminit</h3><input type="password" id="pw" placeholder="Kodi" required><p id="msg"></p><div class="row"><button class="btn">Hyr</button>${close}</div></form>`;
+  dlg.firstChild.onsubmit=async e=>{e.preventDefault();code=$("pw").value;try{await api({action:"login"});await load();if(!loaded)throw new Error("Të dhënat nuk u ngarkuan. Provo përsëri.");panel()}catch(x){code="";$("msg").textContent=x.message}};
+  dlg.showModal();
+}
+const F={phone:"Telefoni / WhatsApp",email:"Email",tiktok:"TikTok (pa @)",address:"Adresa",map:"Kërkimi në hartë"};
+const carBox=(c={})=>`<fieldset data-img="${esc(c.img||"")}"><input class="n" placeholder="Emri i makinës" value="${esc(c.name)}"><input class="e" placeholder="Motori (p.sh. 2.0 naftë)" value="${esc(c.engine)}"><input class="c" type="number" placeholder="Çmimi € (qira: për ditë)" value="${esc(c.price)}"><select class="k"><option value="">Me qera</option><option value="1"${c.sale?" selected":""}>Në shitje</option></select><select class="r"><option value="">E lirë</option><option value="1"${c.res?" selected":""}>E rezervuar</option></select><label>Foto<input class="f" type="file" accept="image/*"></label><button type="button" class="btn alt" onclick="this.parentNode.remove()">Fshi makinën</button></fieldset>`;
+function panel(){
+  dlg.innerHTML=`<form><h3>Paneli i adminit</h3><div id="cars">${data.cars.map(carBox).join("")}</div><button type="button" class="btn alt" id="add">Shto makinë</button><fieldset><legend>Kontaktet</legend>${Object.entries(F).map(([k,l])=>`<label>${l}<input id="s_${k}" value="${esc(data.settings[k])}"></label>`).join("")}</fieldset><p id="msg" role="status"></p><div class="row"><button class="btn" id="save">Ruaj ndryshimet</button>${close}</div></form>`;
+  $("add").onclick=()=>$("cars").insertAdjacentHTML("beforeend",carBox());
+  dlg.firstChild.onsubmit=async e=>{e.preventDefault();$("save").disabled=true;$("msg").textContent="Po ruhet...";
+    try{const cars=[];
+      for(const b of $("cars").children){const q=s=>b.querySelector(s);
+        if(q(".f").files[0]){b.dataset.img=(await api({action:"upload",image:await shrink(q(".f").files[0])})).id;q(".f").value=""}
+        cars.push({img:b.dataset.img,name:q(".n").value,engine:q(".e").value,price:q(".c").value,res:!!q(".r").value,sale:!!q(".k").value})}
+      const settings={};for(const k in F)settings[k]=$("s_"+k).value.trim();
+      await api({action:"save",data:{cars,settings}});data={cars,settings};render();$("msg").textContent="U ruajt.";
+    }catch(x){$("msg").textContent=x.message}
+    $("save").disabled=false};
+}
+$("gear").onclick=()=>{if(code)panel(),dlg.showModal();else login()};
+render();load();
+</script>
+</body>
+</html>
